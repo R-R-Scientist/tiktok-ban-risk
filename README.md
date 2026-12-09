@@ -27,29 +27,29 @@ En plataformas con millones de publicaciones diarias, revisar manualmente todos 
 #### Distribución de variables numéricas (Activos vs. Baneados)
 | Vistas | Likes |
 | :---: | :---: |
-| [reports/figures/boxplot_vistas.png] | [reports/figures/boxplot_likes.png] |
+| ![Boxplot de vistas](reports/figures/boxplot_vistas.png) | ![Boxplot de likes](reports/figures/boxplot_likes.png) |
 
 | Compartidos | Descargas |
 | :---: | :---: |
-| [reports/figures/boxplot_compartidos.png] | [reports/figures/boxplot_descargas.png] |
+| ![Boxplot de compartidos](reports/figures/boxplot_compartidos.png) | ![Boxplot de descargas](reports/figures/boxplot_descargas.png) |
 
 | Comentarios | Duración |
 | :---: | :---: |
-| [reports/figures/boxplot_comentarios.png] | [reports/figures/boxplot_duracion.png] |
+| ![Boxplot de comentarios](reports/figures/boxplot_comentarios.png) | ![Boxplot de duración](reports/figures/boxplot_duracion.png) |
 
 #### Relación entre métricas de engagement (colinealidad)
 | Visualizaciones vs. Likes | Descargas vs. Compartidos |
 | :---: | :---: |
-| [reports/figures/Visaulizaciones_vs_likes.png] | [reports/figures/Descargas_vs_compartidos.png] |
+| ![Visualizaciones vs likes](reports/figures/Visaulizaciones_vs_likes.png) | ![Descargas vs compartidos](reports/figures/Descargas_vs_compartidos.png) |
 
 | Comentarios vs. Descargas | Comentarios vs. Compartidos |
 | :---: | :---: |
-| [reports/figures/Comentarios_vs_descargas.png] | [reports/figures/Comentarios_vs_compartidos.png] |
+| ![Comentarios vs descargas](reports/figures/Comentarios_vs_descargas.png) | ![Comentarios vs compartidos](reports/figures/Comentarios_vs_compartidos.png) |
 
 #### Tasa de baneo por variables categóricas
 | Según tipo de información (`claim_status`) | Según tipo de cuenta (`verified_status`) |
 | :---: | :---: |
-| [reports/figures/baneo_según_informacion.png] | [reports/figures/baneo_según_cuenta.png] |
+| ![Baneo según información](reports/figures/baneo_segun_informacion.png) | ![Baneo según cuenta](reports/figures/baneo_segun_cuenta.png) |
 
 ## 4. Metodología y modelado
 - **Partición sin fuga de datos:** 60% entrenamiento (10,210 filas), 20% validación (`X_cv`) y 20% prueba (`X_prueba`).
@@ -98,7 +98,7 @@ tiktok-ban-risk/
 ## 6. Cómo reproducir este proyecto
 ```bash
 # 1. Clonar el repositorio
-git clone [https://github.com/TU_USUARIO/tiktok-ban-risk.git](https://github.com/R-R-Scientist/tiktok-ban-risk.git)
+git clone [https://github.com/R-R-Scientist/tiktok-ban-risk.git](https://github.com/R-R-Scientist/tiktok-ban-risk.git)
 cd tiktok-ban-risk
 
 # 2. Crear y activar entorno virtual
