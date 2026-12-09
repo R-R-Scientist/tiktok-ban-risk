@@ -80,7 +80,7 @@ La cercanía entre las métricas de validación y prueba confirma ausencia de so
 ```text
 tiktok-ban-risk/
 ├── data/
-│   ├── raw/                 # Dataset original (descargado vía script, ignorado en Git)
+│   ├── raw/                 # Dataset original (descargado vía API de Kaggle, ignorado en Git)
 │   └── processed/           # Dataset limpio (ignorado en Git)
 ├── notebooks/
 │   ├── 1.-Limpieza.ipynb
@@ -88,8 +88,6 @@ tiktok-ban-risk/
 │   └── 3.-Regresion_logistica.ipynb
 ├── reports/
 │   └── figures/             # Gráficas finales para documentación
-├── src/
-│   ├── __init__.py
 ├── .gitignore
 ├── requirements.txt
 └── README.md
